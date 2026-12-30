@@ -1,0 +1,3 @@
+data/*.log
+findings.csv
+__pycache__/
